@@ -29,7 +29,7 @@ public class UserResponse {
 
     private Boolean isEmailVerified;
 
-    private Boolean isActive;
+    private Boolean active;
 
     private LocalDateTime createdAt;
 

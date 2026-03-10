@@ -77,7 +77,7 @@ public class UserController {
                 .bio(user.getBio())
                 .profilePicture(user.getProfilePicture())
                 .isEmailVerified(user.getIsEmailVerified())
-                .isActive(user.getIsActive())
+                .active(user.getIsActive())
                 .createdAt(user.getCreatedAt())
                 .updatedAt(user.getUpdatedAt())
                 .build();
